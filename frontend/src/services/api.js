@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:8080/api';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL + '/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
@@ -47,7 +47,6 @@ export const getDashboardStats = async () => {
   return response.data;
 };
 
-
 export const analyzeCv = async (file) => {
   const formData = new FormData();
   formData.append('file', file);
@@ -74,7 +73,6 @@ export const getAnalysisHistory = async () => {
   const response = await api.get('/cv/all');
   return response.data;
 };
-
 
 export const matchJobWithCv = async (cvId, jobDescription) => {
   const response = await api.post(`/job-match/${cvId}`, { jobDescription });
