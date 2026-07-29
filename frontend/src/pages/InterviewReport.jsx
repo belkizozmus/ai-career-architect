@@ -72,19 +72,8 @@ export default function InterviewReport() {
         </div>
 
         <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden">
-    
-          <div className="bg-gradient-to-br from-blue-600 to-indigo-700 p-10 text-center relative overflow-hidden">
-            <div className="relative z-10 flex flex-col items-center justify-center">
-              <Trophy className="text-yellow-400 mb-4" size={48} />
-              <h2 className="text-xl font-semibold text-blue-100 mb-2">Mülakat Başarı Puanınız</h2>
-              <div className="text-7xl font-black text-white flex items-baseline">
-                {score}<span className="text-4xl text-blue-300 ml-1">/100</span>
-              </div>
-            </div>
-            <Sparkles className="absolute top-10 right-10 text-white opacity-20" size={100} />
-            <BrainCircuit className="absolute bottom-[-20px] left-[-20px] text-white opacity-10" size={150} />
-          </div>
 
+          {/* TEK VE DOĞRU OLAN PUAN KARTI */}
           <div className="bg-gradient-to-br from-blue-600 to-indigo-700 p-10 text-center relative overflow-hidden">
             <div className="relative z-10 flex flex-col items-center justify-center">
               <Trophy className="text-yellow-400 mb-4" size={48} />
@@ -99,6 +88,8 @@ export default function InterviewReport() {
                 </p>
               )}
             </div>
+            <Sparkles className="absolute top-10 right-10 text-white opacity-20" size={100} />
+            <BrainCircuit className="absolute bottom-[-20px] left-[-20px] text-white opacity-10" size={150} />
           </div>
 
           <div className="p-8 space-y-8">
