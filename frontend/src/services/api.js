@@ -55,8 +55,11 @@ export const getDashboardStats = async () => {
 export const analyzeCv = async (file) => {
   const formData = new FormData();
   formData.append("file", file); 
-
-  const response = await api.post('/cv/upload', formData);
+  const response = await api.post('/cv/upload', formData, {
+    headers: {
+      'Content-Type': undefined
+    },
+  });
   return response.data;
 };
 
